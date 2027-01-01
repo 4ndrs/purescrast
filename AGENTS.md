@@ -13,6 +13,10 @@ window movement and letterboxing. Preserve existing player bindings and
 clip marks. Verify that stop finalizes a playable recording and that the
 selection outline stays out of the result.
 
+Coordinate the [desktop region selector](https://github.com/4ndrs/purescrot/issues/9)
+across PureScrot and PureScrast. Compare the outline, selected pixels,
+confirmation and cancellation using the same desktop grid.
+
 ## Agent skills
 
 - Use [GitHub Issues](docs/agents/issue-tracker.md) for specifications and

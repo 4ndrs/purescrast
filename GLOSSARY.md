@@ -15,6 +15,9 @@ The area of the desktop selected for a **recording**. Its position depends on th
 **Video crop**:
 A rectangle within a video frame. Its position in the video stays the same when the player window moves.
 
-**Cropbox**:
+**Desktop region selector**:
+The outline and controls used to select a **region** on the desktop.
+
+**mpv cropbox**:
 The visible outline used to choose part of the picture in the player.
 Its corners can appear at different screen positions as the picture scales.
