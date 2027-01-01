@@ -1,7 +1,7 @@
 # Working on PureScrast
 
-Record a region on macOS, Wayland or X11 using the same controls.
-Select a desktop region, start recording and stop to save a playable file.
+PureScrast is a standalone desktop recorder for macOS, Wayland and X11.
+Select a region, start recording and stop to save a playable file.
 
 Read the [project plan](https://github.com/4ndrs/purescrast/issues/1) and the issue for the current
 change. The capture backend, implementation language and shortcuts are
@@ -9,8 +9,9 @@ open decisions. Record confirmed choices in the relevant issue.
 
 Focus on desktop recording. Check display scaling, cancellation and
 permission failures. Verify that stop finalizes a playable recording and
-the selection outline stays out of the result. Compare a standalone
-recorder with adding capture to pwebm in [the design issue](https://github.com/4ndrs/purescrast/issues/4).
+the selection outline stays out of the result. Recording must work without pwebm and start
+even when an encode is queued. Treat size-limited export as a separate,
+optional step that uses the completed file. Preserve the original.
 Keep existing playback and encoding workflows intact.
 
 Coordinate the [desktop region selector](https://github.com/4ndrs/purescrot/issues/9)

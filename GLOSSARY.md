@@ -1,7 +1,7 @@
 # PureScrast
 
-Record a region on macOS, Wayland or X11 using the same controls.
-Select a desktop region, start recording and stop to save a playable file.
+PureScrast is a standalone desktop recorder for macOS, Wayland and X11.
+Select a region, start recording and stop to save a playable file.
 
 ## Language
 
