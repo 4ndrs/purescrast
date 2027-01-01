@@ -1,17 +1,17 @@
 # Working on PureScrast
 
 Record a region on macOS, Wayland or X11 using the same controls.
-In mpv, the goal is to start recording as soon as you finish drawing
-the cropbox.
+Select a desktop region, start recording and stop to save a playable file.
 
 Read the [project plan](https://github.com/4ndrs/purescrast/issues/1) and the issue for the current
 change. The capture backend, implementation language and shortcuts are
 open decisions. Record confirmed choices in the relevant issue.
 
-Distinguish a screen region from a video crop. Check display scaling,
-window movement and letterboxing. Preserve existing player bindings and
-clip marks. Verify that stop finalizes a playable recording and that the
-selection outline stays out of the result.
+Focus on desktop recording. Check display scaling, cancellation and
+permission failures. Verify that stop finalizes a playable recording and
+the selection outline stays out of the result. Compare a standalone
+recorder with adding capture to pwebm in [the design issue](https://github.com/4ndrs/purescrast/issues/4).
+Keep existing playback and encoding workflows intact.
 
 Coordinate the [desktop region selector](https://github.com/4ndrs/purescrot/issues/9)
 across PureScrot and PureScrast. Compare the outline, selected pixels,
@@ -33,7 +33,7 @@ with the first executable change. Use Matt Pocock TDD for behavior changes.
 Reproduce one failure through a public interface, make the smallest fix
 and rerun the suite before refactoring.
 
-Use synthetic media and isolated output, settings and mpv profiles.
+Use synthetic media, isolated output directories and private settings.
 Keep automated desktop tests in a private session. Never operate a live
 desktop or overwrite clipboard contents during automated checks. Check
 cancellation and denied access. Never silently widen a selection.
